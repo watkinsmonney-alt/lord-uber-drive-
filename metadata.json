@@ -1,0 +1,13 @@
+{
+  "name": "Uber Driver Ghana",
+  "description": "An AI-powered, high-converting onboarding and education portal for Uber drivers in Ghana, featuring an interactive earnings calculator, real-time Gemini document verification, and a localized AI assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Document Scanning",
+    "Earnings Estimator",
+    "Twi & English Conversational Chatbot",
+    "SEO Content Generation"
+  ]
+}
